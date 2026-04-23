@@ -1,0 +1,9 @@
+{
+  "name": "dailynews-server",
+  "version": "1.0.0",
+  "description": "Django Backend Wrapper for MERN replacement",
+  "scripts": {
+    "start": ".\\venv\\Scripts\\python.exe manage.py runserver 5000",
+    "dev": ".\\venv\\Scripts\\python.exe manage.py runserver 5000"
+  }
+}
